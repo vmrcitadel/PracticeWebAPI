@@ -1,0 +1,15 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "SchoolDB API",
+    "version": "v1",
+    "description": "API documentation for the SchoolDB application."
+  },
+  "host": "localhost:5001",
+  "basePath": "/",
+  "schemes": [
+    "https"
+  ],
+  "paths": {},
+  "definitions": {}
+}
